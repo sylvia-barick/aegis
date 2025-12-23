@@ -110,4 +110,4 @@ const Card = React.forwardRef<HTMLDivElement, CardProps>(
 
 Card.displayName = "Card"
 
-export { Card, CardContent, cardVariants }
+export { Card, Card as EnhancedCard, CardContent, cardVariants }

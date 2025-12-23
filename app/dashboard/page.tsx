@@ -8,13 +8,8 @@ import Link from "next/link"
 
 export default function DashboardPage() {
   return (
-    <div className="min-h-screen bg-red-500 text-white relative">
+    <div className="min-h-screen bg-[#f3f1ea] text-black relative">
       <div className="mx-auto max-w-7xl px-4 py-16 relative z-10">
-        {/* TESTING - THIS SHOULD BE VISIBLE */}
-        <div className="bg-yellow-400 text-black p-8 text-center mb-8 border-4 border-black">
-          <h1 className="text-4xl font-black">🚨 DASHBOARD UPDATED - TEST MODE 🚨</h1>
-          <p className="text-xl font-bold">If you can see this, the changes are working!</p>
-        </div>
         {/* Back Button */}
         <Link href="/">
           <Button
@@ -35,7 +30,7 @@ export default function DashboardPage() {
             Aegis Protocol Dashboard
           </h1>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Real-time monitoring of the Aegis Smart Protocol • Updated Design
+            Real-time monitoring of the Aegis Smart Protocol
           </p>
         </motion.div>
 

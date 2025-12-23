@@ -2,7 +2,6 @@
 
 import { motion } from "framer-motion"
 import { Button } from "@/components/ui/button"
-import { Card } from "@/components/ui/card"
 import { Card as EnhancedCard } from "@/components/ui/enhanced-card"
 import { Hero } from "@/components/ui/hero-with-mockup-enhanced"
 import { MarqueeEffectDemo } from "@/components/ui/marquee-demo"
@@ -161,14 +160,24 @@ export default function Home() {
       {/* Final CTA */}
       <section className="px-4 py-32 bg-[#f3f1ea] relative">
         <BackgroundParticles />
+        
+        {/* Subtle brutalist accents */}
+        <div className="absolute top-20 left-20 w-16 h-16 bg-black opacity-10 rotate-12"></div>
+        <div className="absolute bottom-20 right-20 w-12 h-24 bg-black opacity-10"></div>
+        
         <div className="mx-auto max-w-4xl text-center relative z-10">
           <motion.h2
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="mb-12 text-balance text-4xl font-bold md:text-6xl text-black"
+            className="mb-12 text-balance text-4xl font-black md:text-6xl text-black relative"
           >
-            This is what emergency aid should look like in 2025.
+            <span className="relative">
+              This is what emergency aid should look like in 
+              <span className="bg-yellow-300 px-3 py-1 mx-2 border-2 border-black shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] inline-block font-black">
+                2025
+              </span>
+            </span>
           </motion.h2>
 
           <motion.div
@@ -176,27 +185,22 @@ export default function Home() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: 0.2 }}
-            className="flex flex-col items-center justify-center gap-4 sm:flex-row"
+            className="flex flex-col items-center justify-center gap-6 sm:flex-row"
           >
             <Link href="/dashboard">
-              <Button size="xl" className="bg-black text-white hover:bg-black/90 text-lg">
+              <Button 
+                size="xl" 
+                className="bg-black text-white font-bold text-lg border-2 border-black shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] hover:translate-x-[-2px] hover:translate-y-[-2px] transition-all duration-200"
+              >
                 Enter Live Demo
               </Button>
             </Link>
-            <Link href="/cards">
-              <Button
-                size="xl"
-                variant="outline"
-                className="border-black/20 bg-transparent text-lg text-black hover:bg-black/5"
-              >
-                View Card Components
-              </Button>
-            </Link>
+            
             <Link href="/architecture">
               <Button
                 size="xl"
                 variant="outline"
-                className="border-black/20 bg-transparent text-lg text-black hover:bg-black/5"
+                className="border-2 border-black bg-white text-black font-bold text-lg shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] hover:shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] hover:translate-x-[-2px] hover:translate-y-[-2px] transition-all duration-200"
               >
                 Explore Smart Contracts
               </Button>
